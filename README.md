@@ -1,5 +1,4 @@
-# Linux for DevOps 🚀
-
+# Linux for DevOps 
 This repository contains my Linux learning journey for DevOps and Cloud Engineering.
 
 ---
@@ -59,9 +58,6 @@ linux-for-devops/
 - Git & GitHub
 
 ---
-
-
-
 # Author
 
 P. Vishnu Vardhan
